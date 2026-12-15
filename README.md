@@ -58,13 +58,13 @@ Turning raw data into meaningful business insights.
 
 [View Project](https://github.com/rushikeshpatil24/Zomato-Exploratory-Data-Analysis-Project)
 
-### 🏏 IPL Match Analysis
+### 🏏 IPL Match Analysis Dashboard (2008–2018)
 
-- Analyzed IPL match data from 2008 to 2018.
-- Evaluated team performance and toss decisions.
-- Created an interactive Excel dashboard.
+An interactive Excel dashboard analyzing IPL team performance, toss decisions, match venues, player awards and championship winners.
 
-**Tools:** Excel, Pivot Tables, Pivot Charts
+**Tools:** Microsoft Excel, Pivot Tables, Pivot Charts, Slicers
+
+🔗 [View Project](https://github.com/rushikeshpatil24/ipl-match-analysis-dashboard)
 
 ---
 
