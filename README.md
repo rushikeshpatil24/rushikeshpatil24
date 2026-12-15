@@ -46,7 +46,7 @@ Turning raw data into meaningful business insights.
 
 **Tools:** Python, Pandas, MySQL, Power BI
 
-[View Project](https://github.com/rushikeshpatil24/customer_behavior_analysis)
+[View Project](https://github.com/rushikeshpatil24/customer-shopping-behavior-analysis)
 
 ### 🍽️ Zomato Exploratory Data Analysis
 
@@ -56,7 +56,7 @@ Turning raw data into meaningful business insights.
 
 **Tools:** Python, Pandas, Matplotlib, Seaborn
 
-[View Project](https://github.com/rushikeshpatil24/Zomato-Exploratory-Data-Analysis-Project)
+[View Project](https://github.com/rushikeshpatil24/zomato-exploratory-data-analysis)
 
 ### 🏏 IPL Match Analysis
 
