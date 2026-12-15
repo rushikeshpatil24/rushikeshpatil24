@@ -56,7 +56,7 @@ Turning raw data into meaningful business insights.
 
 **Tools:** Python, Pandas, Matplotlib, Seaborn
 
-[View Project](https://github.com/rushikeshpatil24/zomato-exploratory-data-analysis)
+[View Project](https://github.com/rushikeshpatil24/Zomato-Exploratory-Data-Analysis-Project)
 
 ### 🏏 IPL Match Analysis
 
